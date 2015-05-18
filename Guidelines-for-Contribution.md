@@ -1,5 +1,3 @@
-# Guidelines For Contribution
-
 Here are some guidelines for people who want to contribute their code
 to this software. Heavily borrowed from Git.
 
