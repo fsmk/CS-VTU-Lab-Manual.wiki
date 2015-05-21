@@ -3,5 +3,6 @@ Please contact the respective owners of each section/lab to discuss your contrib
 Lab | Owner
 ----|------
 USP | @arunisaac
-DBMS|@cyberhck
+DBMS| @cyberhck
+DS  | @KarthikNayak
 If you want to volunteer to own one of the labs, please contact: @viggyprabhu.
