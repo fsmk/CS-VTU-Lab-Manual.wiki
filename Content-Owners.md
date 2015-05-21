@@ -4,5 +4,4 @@ Lab | Owner
 ----|------
 USP | @arunisaac
 DBMS|@cyberhck
-----|------
 If you want to volunteer to own one of the labs, please contact: @viggyprabhu.
