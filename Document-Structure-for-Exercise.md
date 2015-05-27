@@ -1,4 +1,4 @@
-Every experiment in the lab manuals must have its own chapter with the following general structure.
+Every exercise in the lab manuals must have its own chapter with the following general structure.
 
 ## Objective
 
